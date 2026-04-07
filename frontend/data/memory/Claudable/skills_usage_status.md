@@ -1,0 +1,1 @@
+Skills MCP服务后端正在初始化，需要30-120秒加载模型。该服务提供三个核心工具：find_helpful_skills(语义搜索技能)、read_skill_document(读取技能文档)、list_skills(列出所有技能)。Skills系统包含经过验证的技能库，提供最佳实践和分步指导。当前状态：等待后端启动完成。

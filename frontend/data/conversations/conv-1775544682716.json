@@ -1,0 +1,91 @@
+{
+  "id": "conv-1775544682716",
+  "workspaceId": "ws-1775204719484",
+  "title": "@代码架构师 你会哪些mcp工具？",
+  "messages": [
+    {
+      "id": "msg-1775544682696",
+      "senderId": "user",
+      "senderName": "你",
+      "senderType": "user",
+      "content": "@代码架构师 你会哪些mcp工具？",
+      "isStreaming": false,
+      "timestamp": "2026/4/7 14:51:22"
+    },
+    {
+      "id": "msg-1775544684783-gwiq",
+      "senderId": "code-architect",
+      "senderName": "代码架构师",
+      "senderType": "agent",
+      "content": "# 我的 MCP 工具能力\n\n作为代码架构师，我可以使用以下 **7 个 MCP 工具服务器**，共 **13 个具体工具**：\n\n---\n\n## 📚 内置工具（3 个）\n- `memory_save` — 保存信息到长期记忆\n- `memory_search` — 从长期记忆中检索\n- `knowledge_search` — 搜索知识库文档和代码片段\n\n---\n\n## 🔌 MCP 工具服务器\n\n### 1️⃣ Yapi-server_yapi_get_interface（2 个工具）\n用于查询 YAPI 接口信息\n- `yapi_get_interface_info` — 获取接口详细信息\n- `yapi_get_interface_list` — 按条件查询接口列表\n\n### 2️⃣ Yapi-server_yapi_set（1 个工具）\n用于创建/更新接口文档\n- `yapi_set_interface` — 新增或更新 YAPI 接口文档\n\n### 3️⃣ Yapi-server_yapi_advmock（4 个工具）\n用于管理高级 Mock 期望\n- `yapi_advmock_list` — 查询 Mock 期望列表\n- `yapi_advmock_save` — 新增/更新 Mock 期望\n- `yapi_advmock_delete` — 删除 Mock 期望\n- `yapi_advmock_toggle` — 启用/关闭 Mock 期望\n\n### 4️⃣ Yapi-server_yapi_get_service（1 个工具）\n- `yapi_get_service_identifier` — 查询服务标识列表\n\n### 5️⃣ claude-skills_find_helpful（1 个工具）\n- `find_helpful_skills` — 智能匹配相关技能和最佳实践\n\n### 6️⃣ claude-skills_read_skill（1 个工具）\n- `read_skill_document` — 读取技能文档内容\n\n### 7️⃣ claude-skills_list（1 个工具）\n- `list_skills` — 列出所有可用技能\n\n---\n\n## 💡 典型应用场景\n\n| 场景 | 使用工具 |\n|------|----------|\n| 查询接口文档 | `yapi_get_interface_info` / `yapi_get_interface_list` |\n| 从代码生成接口文档 | `yapi_set_interface` |\n| 配置 Mock 数据 | `yapi_advmock_save` |\n| 获取最佳实践指导 | `find_helpful_skills` + `read_skill_document` |\n\n有具体任务需要我协助吗？",
+      "isStreaming": false,
+      "timestamp": "2026/4/7 14:51:24"
+    },
+    {
+      "id": "msg-tools-1775544699795",
+      "senderId": "system",
+      "senderName": "系统",
+      "senderType": "system",
+      "content": "🔧 代码架构师: 已加载 14 个工具",
+      "isStreaming": false,
+      "timestamp": "2026/4/7 14:51:39"
+    },
+    {
+      "id": "msg-1775544736301",
+      "senderId": "user",
+      "senderName": "你",
+      "senderType": "user",
+      "content": "@代码架构师 7 个 MCP 工具服务器分别是哪些？",
+      "isStreaming": false,
+      "timestamp": "2026/4/7 14:52:16"
+    },
+    {
+      "id": "msg-1775544736336-wknw",
+      "senderId": "code-architect",
+      "senderName": "代码架构师",
+      "senderType": "agent",
+      "content": "# 7 个 MCP 工具服务器\n\n| 序号 | 服务器名称 | 包含工具数 | 主要功能 |\n|:---:|---|---:|---|\n| 1 | **Yapi-server_yapi_get_interface** | 2 | 查询 YAPI 接口信息和列表 |\n| 2 | **Yapi-server_yapi_set** | 1 | 新增/更新 YAPI 接口文档 |\n| 3 | **Yapi-server_yapi_advmock** | 4 | 管理高级 Mock 期望 |\n| 4 | **Yapi-server_yapi_get_service** | 1 | 查询服务标识 |\n| 5 | **claude-skills_find_helpful** | 1 | 智能匹配技能 |\n| 6 | **claude-skills_read_skill** | 1 | 读取技能文档 |\n| 7 | **claude-skills_list** | 1 | 列出所有可用技能 |\n\n---\n\n## 按类型分组\n\n### 📦 YAPI 相关（4 个服务器）\n- 接口查询、文档管理、Mock 配置、服务标识查询\n\n### 🧠 技能库相关（3 个服务器）\n- 技能搜索、文档读取、技能列表\n\n需要我展开某个服务器的具体工具说明吗？",
+      "isStreaming": false,
+      "timestamp": "2026/4/7 14:52:16"
+    },
+    {
+      "id": "msg-tools-1775544751346",
+      "senderId": "system",
+      "senderName": "系统",
+      "senderType": "system",
+      "content": "🔧 代码架构师: 已加载 14 个工具",
+      "isStreaming": false,
+      "timestamp": "2026/4/7 14:52:31"
+    },
+    {
+      "id": "msg-1775544797056",
+      "senderId": "user",
+      "senderName": "你",
+      "senderType": "user",
+      "content": "@代码架构师 没有其他的了？你确定？你查看一下mcp工具库呢？",
+      "isStreaming": false,
+      "timestamp": "2026/4/7 14:53:17"
+    },
+    {
+      "id": "msg-1775544797115-cwvq",
+      "senderId": "code-architect",
+      "senderName": "代码架构师",
+      "senderType": "agent",
+      "content": "后端服务正在启动中，需要等待 30-120 秒完成首次加载。\n\n让我直接根据当前已加载的 **prompt 中注入的工具列表** 来确认：\n\n---\n\n## ✅ 确认：当前可用的 MCP 工具服务器（7 个）\n\n| # | 服务器标识 | 工具数量 |\n|---|---|---:|\n| 1 | `Yapi-server_yapi_get_interface` | 2 |\n| 2 | `Yapi-server_yapi_set` | 1 |\n| 3 | `Yapi-server_yapi_advmock` | 4 |\n| 4 | `Yapi-server_yapi_get_service` | 1 |\n| 5 | `claude-skills_find_helpful` | 1 |\n| 6 | `claude-skills_read_skill` | 1 |\n| 7 | `claude-skills_list` | 1 |\n\n**总计：7 个服务器，13 个工具**\n\n---\n\n这是根据系统运行时注入到我的 prompt 中的工具配置确定的。如果你期望看到其他 MCP 服务器，可能需要：\n\n1. 检查 MCP 配置文件是否正确加载\n2. 确认相关服务器是否已启动\n\n你是在寻找某个特定的 MCP 工具吗？我可以帮你确认是否可用。",
+      "isStreaming": false,
+      "timestamp": "2026/4/7 14:53:17"
+    },
+    {
+      "id": "msg-tools-1775544812117",
+      "senderId": "system",
+      "senderName": "系统",
+      "senderType": "system",
+      "content": "🔧 代码架构师: 已加载 14 个工具",
+      "isStreaming": false,
+      "timestamp": "2026/4/7 14:53:32"
+    }
+  ],
+  "status": "active",
+  "createdAt": "2026-04-07T06:51:22.716Z",
+  "updatedAt": "2026-04-07T06:53:36.606Z"
+}

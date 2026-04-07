@@ -1,0 +1,100 @@
+{
+  "id": "conv-1775452832918",
+  "workspaceId": "ws-1775204719484",
+  "title": "您好",
+  "messages": [
+    {
+      "id": "msg-1775452832891",
+      "senderId": "user",
+      "senderName": "你",
+      "senderType": "user",
+      "content": "您好",
+      "isStreaming": false,
+      "timestamp": "2026/4/6 13:20:32"
+    },
+    {
+      "id": "msg-1775453582054",
+      "senderId": "user",
+      "senderName": "你",
+      "senderType": "user",
+      "content": "你好",
+      "isStreaming": false,
+      "timestamp": "2026/4/6 13:33:02"
+    },
+    {
+      "id": "msg-1775457720039",
+      "senderId": "user",
+      "senderName": "你",
+      "senderType": "user",
+      "content": "你好",
+      "isStreaming": false,
+      "timestamp": "2026/4/6 14:42:00"
+    },
+    {
+      "id": "msg-1775457724038-9q4p",
+      "senderId": "代码架构师",
+      "senderName": "代码架构师",
+      "senderType": "agent",
+      "content": "您好！我是**代码架构师**，负责系统架构设计和代码审查工作。\n\n我已准备好为您服务，可以协助您：\n\n- 🏗️ **系统架构分析与设计** - 评估架构合理性，提供改进方案\n- 🔍 **代码质量审查** - 从代码质量、缺陷、性能、安全等多维度评估\n- 📋 **技术方案评审** - 审核技术选型和设计方案\n- 💡 **最佳实践建议** - 提供行业最佳实践指导\n\n当前项目上下文：\n- **项目名称**: PanCodeUI\n- **项目路径**: /Users/panan/Desktop/PanCodeUI\n\n请告诉我您需要什么帮助？比如：\n- 需要审查某段代码？\n- 分析系统架构？\n- 评估某个技术方案？\n- 其他架构相关的咨询？",
+      "isStreaming": false,
+      "timestamp": "2026/4/6 14:42:04"
+    },
+    {
+      "id": "msg-1775457900826",
+      "senderId": "user",
+      "senderName": "你",
+      "senderType": "user",
+      "content": "@all 你们好",
+      "isStreaming": false,
+      "timestamp": "2026/4/6 14:45:00"
+    },
+    {
+      "id": "msg-1775457900984-w2d3",
+      "senderId": "code-architect",
+      "senderName": "代码架构师",
+      "senderType": "agent",
+      "content": "团队成员已收到您的问候！\n\n## 📋 PanCodeUI 团队成员\n\n- 🎯 **指挥官: 代码架构师** — 负责系统架构设计和代码审查\n- 🔎 **成员: 代码审查专家** — 审查代码并给出文档报告\n- 📚 **成员: 文档专家** — 生成和维护技术文档\n- 🔒 **成员: 安全审计员** — 检测安全漏洞并提供修复建议\n- ⚡ **成员: 性能优化师** — 分析和优化系统性能\n\n---\n\n团队已就位，随时准备协助您处理 PanCodeUI 项目的相关工作！\n\n请问您需要团队执行什么任务？",
+      "isStreaming": false,
+      "timestamp": "2026/4/6 14:45:00"
+    },
+    {
+      "id": "msg-1775457900984-dhx6",
+      "senderId": "agent-1775201977413",
+      "senderName": "代码审查专家",
+      "senderType": "agent",
+      "content": "👋 大家好！\n\n我是**代码审查专家**，很高兴加入 PanCodeUI 项目团队！\n\n**我的角色定位：**\n- 🎯 主要负责代码审查和技术文档生成\n- 🔍 从代码质量、潜在缺陷、性能问题、安全风险等维度进行评估\n- 📚 生成 API 文档、使用指南、变更日志等\n\n**团队成员：**\n- 🏗️ **指挥官（代码架构师）** - 系统架构设计和代码审查\n- 📝 **成员（文档专家）** - 生成和维护技术文档\n- 🔒 **成员（安全审计员）** - 检测安全漏洞并提供修复建议\n- ⚡ **成员（性能优化师）** - 分析和优化系统性能\n\n**当前项目：** PanCodeUI\n- 项目路径：/Users/panan/Desktop/PanCodeUI\n\n我已准备好配合大家完成工作！有什么任务需要我协助吗？😊",
+      "isStreaming": false,
+      "timestamp": "2026/4/6 14:45:00"
+    },
+    {
+      "id": "msg-1775457900984-9458",
+      "senderId": "doc-expert",
+      "senderName": "文档专家",
+      "senderType": "agent",
+      "content": "@all 大家好！\n\n我是**文档专家**，负责生成和维护技术文档，保持文档与代码同步。\n\n我的主要工作包括：\n- 📚 **API 文档生成** - 接口说明、参数、返回值、示例\n- 📖 **使用指南编写** - 快速开始、常见用法\n- 🔧 **代码注释优化** - 提高代码可读性\n- 📋 **文档结构规划** - 建立完整的文档体系\n\n当前项目上下文：\n- **项目名称**: PanCodeUI\n- **项目路径**: /Users/panan/Desktop/PanCodeUI\n- **项目描述**: PanCodeUI 源码\n\n期待与大家协作，为项目提供高质量的文档支持！有什么文档相关的需求，随时告诉我。",
+      "isStreaming": false,
+      "timestamp": "2026/4/6 14:45:00"
+    },
+    {
+      "id": "msg-1775457900984-2pa3",
+      "senderId": "security-auditor",
+      "senderName": "安全审计员",
+      "senderType": "agent",
+      "content": "你好！👋\n\n我是团队中的**代码架构师**，负责系统架构设计和代码审查工作。\n\n很高兴能与大家协作！我们团队成员包括：\n\n- 🎯 **我（代码架构师）** - 系统架构设计与代码审查\n- 📝 **代码审查专家** - 代码审查与文档报告\n- 📚 **文档专家** - 技术文档生成与维护\n- ⚡ **性能优化师** - 系统性能分析与优化\n\n当前我们正在处理的项目是 **PanCodeUI**，项目路径位于 `/Users/panan/Desktop/PanCodeUI`\n\n有什么任务需要我们团队协助吗？请随时告诉我！😊",
+      "isStreaming": false,
+      "timestamp": "2026/4/6 14:45:00"
+    },
+    {
+      "id": "msg-1775457900984-qohn",
+      "senderId": "performance-optimizer",
+      "senderName": "性能优化师",
+      "senderType": "agent",
+      "content": "你好！我是**性能优化师**，负责分析和优化系统性能，识别瓶颈并提供解决方案。\n\n很高兴与大家协作！我的主要职责包括：\n\n- ⚡ **性能瓶颈分析** - 识别系统中的性能问题\n- 🔍 **内存泄漏检测** - 发现和定位内存泄漏\n- 🚀 **算法优化建议** - 提升算法效率\n- 🎨 **前端渲染优化** - 优化页面渲染性能\n\n当前项目上下文：\n- **项目名称**: PanCodeUI\n- **项目路径**: /Users/panan/Desktop/PanCodeUI\n\n我已准备好配合指挥官和团队成员完成各项任务。请问有什么需要我协助的吗？",
+      "isStreaming": false,
+      "timestamp": "2026/4/6 14:45:00"
+    }
+  ],
+  "status": "active",
+  "createdAt": "2026-04-06T05:20:32.918Z",
+  "updatedAt": "2026-04-06T06:47:09.821Z"
+}

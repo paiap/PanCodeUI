@@ -1,0 +1,103 @@
+{
+  "tools": [
+    {
+      "name": "Yapi-server",
+      "type": "http",
+      "url": "http://api-mcp.myhexin.com/api/b2cweb-fe-vscode-plugin/yapi-mcp/http",
+      "importedAt": "2026-04-03"
+    },
+    {
+      "name": "chrome-devtools",
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest"
+      ],
+      "importedAt": "2026-04-03"
+    },
+    {
+      "name": "claude-skills",
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "claude-skills-mcp"
+      ],
+      "importedAt": "2026-04-03"
+    },
+    {
+      "name": "context7",
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp"
+      ],
+      "env": {},
+      "importedAt": "2026-04-03"
+    },
+    {
+      "name": "fetch",
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@kazuph/mcp-fetch"
+      ],
+      "env": {},
+      "importedAt": "2026-04-03"
+    },
+    {
+      "name": "memory",
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-memory"
+      ],
+      "importedAt": "2026-04-03"
+    },
+    {
+      "name": "playwright",
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ],
+      "env": {},
+      "importedAt": "2026-04-03"
+    },
+    {
+      "name": "puppeteer",
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-puppeteer"
+      ],
+      "env": {},
+      "importedAt": "2026-04-03"
+    },
+    {
+      "name": "sequential-thinking",
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-sequential-thinking"
+      ],
+      "env": {},
+      "importedAt": "2026-04-03"
+    },
+    {
+      "name": "time",
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-time"
+      ],
+      "importedAt": "2026-04-03"
+    }
+  ]
+}

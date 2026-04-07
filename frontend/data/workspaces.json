@@ -1,0 +1,35 @@
+{
+  "workspaces": [
+    {
+      "id": "ws-1775204719484",
+      "name": "PanCodeUI",
+      "path": "/Users/panan/Desktop/PanCodeUI",
+      "description": "PanCodeUI 源码",
+      "orchestratorId": "code-architect",
+      "agents": [
+        "agent-1775201977413",
+        "doc-expert",
+        "security-auditor",
+        "performance-optimizer"
+      ],
+      "status": "active",
+      "createdAt": "2026-04-03"
+    },
+    {
+      "id": "ws-1775545974238",
+      "name": "Claudable",
+      "path": "/Users/panan/Desktop/Claudable 2",
+      "description": "Claudable-agent框架",
+      "orchestratorId": "code-architect",
+      "agents": [
+        "agent-1775201977413",
+        "ai-engineer-agent-imported",
+        "doc-expert",
+        "security-auditor",
+        "test-engineer"
+      ],
+      "status": "active",
+      "createdAt": "2026-04-07"
+    }
+  ]
+}

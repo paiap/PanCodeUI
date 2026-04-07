@@ -1,0 +1,12 @@
+{
+  "providers": [
+    {
+      "id": "provider-1775205347048",
+      "name": "智谱 GLM",
+      "baseUrl": "https://open.bigmodel.cn/api/anthropic",
+      "apiKey": "fd10737738364eb6b087a8d5c3e1ce00.RLLyfpxnPsoZA0QC",
+      "isDefault": true,
+      "createdAt": "2026-04-03"
+    }
+  ]
+}

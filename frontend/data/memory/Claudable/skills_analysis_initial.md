@@ -1,0 +1,1 @@
+Skills系统后端正在启动中，首次运行需要30-120秒加载模型。系统架构：基于Claude MCP架构，提供三个主要工具：1) find_helpful_skills - 语义搜索和发现相关技能 2) read_skill_document - 读取技能文档和脚本 3) list_skills - 列出所有可用技能。Skills系统提供经过验证的技能和最佳实践，支持step-by-step指导。
