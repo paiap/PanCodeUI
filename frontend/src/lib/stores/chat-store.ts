@@ -201,6 +201,38 @@ export const useChatStore = create<ChatStore>((set, get) => ({
                   timestamp: new Date().toLocaleString('zh-CN'),
                 }],
               }))
+            } else if (data.type === 'interrupt') {
+              // Human-in-the-loop: Agent 请求审批
+              const agentName = data.agentName || 'system'
+              const toolName = data.toolName
+              const args = data.args
+              set(s => ({
+                messages: [...s.messages, {
+                  id: `msg-interrupt-${Date.now()}`,
+                  senderId: 'system',
+                  senderName: '系统',
+                  senderType: 'system' as const,
+                  content: `⏸️ **${agentName}** 请求执行危险操作: \`${toolName}\`\n\n参数: \`${JSON.stringify(args)}\`\n\n等待审批中...`,
+                  isStreaming: false,
+                  timestamp: new Date().toLocaleString('zh-CN'),
+                }],
+                conversationStatus: 'interrupted' as const,
+              }))
+            } else if (data.type === 'interrupt_resolved') {
+              // 审批通过，恢复执行
+              const approved: boolean = data.approved
+              set(s => ({
+                messages: [...s.messages, {
+                  id: `msg-resume-${Date.now()}`,
+                  senderId: 'system',
+                  senderName: '系统',
+                  senderType: 'system' as const,
+                  content: approved ? `✅ 操作已批准，继续执行...` : `❌ 操作已拒绝`,
+                  isStreaming: false,
+                  timestamp: new Date().toLocaleString('zh-CN'),
+                }],
+                conversationStatus: 'active' as const,
+              }))
             } else if (data.type === 'agents_all_done') {
               // Phase 2: 所有 Agent 执行完毕
               // 不需要特殊处理，synthesis_start 会紧随其后
