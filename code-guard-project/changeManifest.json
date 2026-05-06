@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-03-04T00:00:00Z",
+  "base": "HEAD",
+  "target": "WORKING_DIR",
+  "files": {
+    "total": 9,
+    "added": 0,
+    "modified": 9,
+    "deleted": 0,
+    "list": [
+      {"path": "README.md", "status": "M", "type": "documentation"},
+      {"path": "assets/report-template.md", "status": "M", "type": "template"},
+      {"path": "commands/code-guard.md", "status": "M", "type": "command"},
+      {"path": "references/check-rules.md", "status": "M", "type": "documentation"},
+      {"path": "references/severity-matrix.md", "status": "M", "type": "documentation"},
+      {"path": "skills/ai-semantic-reviewer/SKILL.md", "status": "M", "type": "skill"},
+      {"path": "skills/git-diff-extractor/SKILL.md", "status": "M", "type": "skill"},
+      {"path": "skills/static-analyzer/SKILL.md", "status": "M", "type": "skill"},
+      {"path": "skills/test-impact-analyzer/SKILL.md", "status": "M", "type": "skill"}
+    ]
+  },
+  "code_files": {
+    "frontend": 0,
+    "test": 0
+  }
+}

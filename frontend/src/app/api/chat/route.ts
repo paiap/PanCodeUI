@@ -2,8 +2,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import type { StreamMode } from '@langchain/langgraph'
 import { readAgent, listWorkspaces } from '@/lib/data-path'
 import { getWorkflowGraph } from '@/lib/agent/graph'
-import { graphToSseStream } from '@/lib/agent/graph/sse-bridge'
-import { HumanMessage } from '@langchain/core/messages'
+import { HumanMessage, AIMessage } from '@langchain/core/messages'
 
 export const runtime = 'nodejs'
 export const maxDuration = 120
@@ -87,7 +86,7 @@ function streamFromGraph(params: GraphStreamParams): Response {
 
   // 构建 LangChain 消息历史
   const messages = history.map(m =>
-    new HumanMessage(m.content),
+    m.role === 'assistant' ? new AIMessage(m.content) : new HumanMessage(m.content),
   )
 
   // 图输入

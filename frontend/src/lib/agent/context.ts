@@ -10,7 +10,7 @@
  */
 
 import { readAgent, readSkill, listWorkspaces } from '@/lib/data-path'
-import type { TaskPlan } from './workflow'
+import type { TaskPlan } from './graph/state'
 import fs from 'fs'
 import path from 'path'
 

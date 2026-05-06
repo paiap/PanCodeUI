@@ -5,6 +5,8 @@
  * - 节点内通过 writer({ type, ...data }) 发出自定义事件
  * - graph.stream({ streamMode: ['custom'] }) 捕获这些事件
  * - 此模块将 custom 事件转为 `data: JSON\n\n` 格式的 ReadableStream
+ *
+ * 注意：LangGraph custom stream 实际格式为 [path[], "custom", payload]（3 元素数组）
  */
 
 export interface SSEEvent {
@@ -24,9 +26,9 @@ export function graphToSseStream(
     async start(controller) {
       try {
         for await (const event of graphStream) {
-          // LangGraph custom stream 格式: [eventName, payload]
-          if (Array.isArray(event) && event.length >= 2) {
-            const [, payload] = event
+          // LangGraph custom stream 格式: [path[], "custom", payload]
+          if (Array.isArray(event) && event.length >= 3 && event[1] === 'custom') {
+            const payload = event[2]
             if (payload && typeof payload === 'object' && 'type' in payload) {
               controller.enqueue(
                 encoder.encode(`data: ${JSON.stringify(payload)}\n\n`),

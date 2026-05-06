@@ -317,3 +317,37 @@ Route (app)                              Size     First Load JS
 - 条件渲染使用三元运算符保持简洁
 - 保持代码风格一致
 - 每个步骤完成后进行回归测试
+
+---
+
+# CodeGuard 前端工作流优化
+
+## 修改汇总
+
+### P0 修复（影响对话功能）
+- [x] **route.ts**: 修复消息历史 assistant 角色丢失 — 根据 role 区分 HumanMessage/AIMessage
+- [x] **agent-execute.ts**: agentExecuteNode 执行前发射 `agents_start` SSE 事件
+
+### P1 修复（用户体验和稳定性）
+- [x] **agent-execute.ts**: singleAgentNode 存储 agentResults 到状态
+- [x] **route.ts**: 删除 sse-bridge.ts 的无用 import
+- [x] **context.ts**: TaskPlan 导入从 `./workflow` 改为 `./graph/state`
+- [x] **classify.ts**: 删除未使用的 writer import
+
+### P2 优化（代码质量）
+- [x] **shared-llm.ts**: 添加 LLM 实例 Map 缓存
+- [x] **sse-bridge.ts**: 修复事件格式为正确的 3 元素数组格式
+
+## 修改的文件列表
+1. `src/app/api/chat/route.ts`
+2. `src/lib/agent/graph/nodes/agent-execute.ts`
+3. `src/lib/agent/graph/nodes/classify.ts`
+4. `src/lib/agent/context.ts`
+5. `src/lib/agent/graph/shared-llm.ts`
+6. `src/lib/agent/graph/sse-bridge.ts`
+
+## Review
+- 所有修改均为低复杂度改动，每处改动影响范围最小化
+- 未引入新依赖或新文件
+- 核心修复（消息历史角色、agents_start 事件）直接影响对话能否正常工作
+- sse-bridge.ts 从死代码变为可复用的正确实现

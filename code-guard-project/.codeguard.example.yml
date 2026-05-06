@@ -1,0 +1,227 @@
+# Code Guard 配置示例
+# 复制此文件为 .codeguard.yml 并根据项目需求修改
+
+# ===========================================
+# 基础配置
+# ===========================================
+
+# 基准分支/提交（默认: HEAD~1）
+base_branch: main
+
+# 目标分支/提交（默认: HEAD）
+target_branch: HEAD
+
+# ===========================================
+# 文件过滤
+# ===========================================
+
+# 包含的文件模式
+include:
+  - "src/**/*.{ts,tsx,js,jsx}"
+  - "apps/**/*.{ts,tsx}"
+  - "packages/**/*.{ts,tsx}"
+
+# 排除的文件模式
+exclude:
+  - "**/*.test.{ts,tsx}"
+  - "**/*.spec.{ts,tsx}"
+  - "**/*.stories.{ts,tsx}"
+  - "**/__tests__/**"
+  - "**/node_modules/**"
+  - "**/dist/**"
+  - "**/.next/**"
+  - "**/build/**"
+
+# 最大检查文件数
+max_files: 50
+
+# ===========================================
+# 规则配置
+# ===========================================
+
+rules:
+  # TypeScript 检查
+  typescript:
+    enabled: true
+    strict: true
+    config_file: "tsconfig.json"
+
+  # ESLint 检查
+  eslint:
+    enabled: true
+    max_warnings: 0
+    config_file: ".eslintrc.js"
+
+  # 导入检查
+  imports:
+    enabled: true
+    check_unused: true
+    check_circular: true
+
+  # 逻辑错误检查
+  logic:
+    enabled: true
+
+  # 边界条件检查
+  boundary:
+    enabled: true
+
+  # 空值检查
+  null_check:
+    enabled: true
+
+  # 安全检查
+  security:
+    enabled: true
+
+  # 测试验证
+  test:
+    enabled: true
+
+# ===========================================
+# 严重程度覆盖
+# ===========================================
+
+# 自定义规则严重程度
+severity_overrides:
+  # 提升某些规则的严重程度
+  NL-001: HIGH      # 空值检查
+  SC-001: CRITICAL  # XSS 风险
+
+  # 降低某些规则的严重程度
+  ES-006: LOW       # console 语句
+  LG-003: false     # 禁用永真条件检查
+  LG-004: false     # 禁用永假条件检查
+
+# ===========================================
+# 阈值配置
+# ===========================================
+
+thresholds:
+  # CRITICAL 问题阈值（>= 1 阻塞）
+  critical: 0
+
+  # HIGH 问题阈值（>= 3 阻塞）
+  high: 3
+
+  # MEDIUM 问题阈值（>= 5 警告）
+  medium: 5
+
+# ===========================================
+# 测试配置
+# ===========================================
+
+test:
+  # 测试框架 (auto | vitest | jest | mocha)
+  framework: auto
+
+  # 是否收集覆盖率
+  coverage: true
+
+  # 覆盖率阈值
+  coverage_threshold:
+    lines: 80
+    branches: 70
+    functions: 80
+    statements: 80
+
+  # 是否并行执行
+  parallel: true
+
+  # 单个测试超时（毫秒）
+  timeout: 30000
+
+  # E2E 测试配置
+  e2e:
+    enabled: false
+    framework: playwright  # playwright | cypress
+
+# ===========================================
+# AI 审查配置
+# ===========================================
+
+ai_review:
+  # 是否启用 AI 语义审查
+  enabled: true
+
+  # 审查维度
+  checks:
+    logic: true       # 逻辑错误
+    boundary: true    # 边界条件
+    null: true        # 空值异常
+    security: true    # 安全漏洞
+
+  # Token 管理
+  max_tokens: 4000
+
+  # 分块策略（大型 diff）
+  chunk:
+    enabled: true
+    max_chunk_size: 2000
+
+# ===========================================
+# 报告配置
+# ===========================================
+
+report:
+  # 报告输出目录
+  output_dir: "."
+
+  # 报告文件名模板
+  filename_template: "code-guard-report-{timestamp}.md"
+
+  # 报告保留天数（0 表示不清理）
+  retention_days: 7
+
+  # 是否脱敏敏感信息
+  redact_secrets: true
+
+  # 报告格式
+  format: markdown  # markdown | json | html
+
+# ===========================================
+# 执行配置
+# ===========================================
+
+execution:
+  # 是否启用快速失败（CRITICAL 问题立即停止）
+  fail_fast: true
+
+  # 是否启用并行执行
+  parallel: false
+
+  # 总超时时间（毫秒）
+  timeout: 300000
+
+  # 是否启用缓存
+  cache:
+    enabled: true
+    ttl: 3600  # 1 小时
+
+# ===========================================
+# Git 配置
+# ===========================================
+
+git:
+  # 是否检查子模块
+  include_submodules: false
+
+  # 是否解析符号链接
+  follow_symlinks: true
+
+  # 最大 diff 大小（字符数）
+  max_diff_size: 100000
+
+# ===========================================
+# 钩子配置（可选）
+# ===========================================
+
+hooks:
+  # 分析前执行
+  pre_analysis:
+    - "npm run lint"
+    - "npm run type-check"
+
+  # 分析后执行
+  post_analysis:
+    - "echo 'Analysis complete'"

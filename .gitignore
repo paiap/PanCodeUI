@@ -36,3 +36,10 @@ coverage/
 # Misc
 *.tmp
 *.temp
+
+# Runtime data (contains API keys and conversations)
+frontend/data/.providers.json
+frontend/data/conversations/
+
+# Claude Code local settings
+.claude/

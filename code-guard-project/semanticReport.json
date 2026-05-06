@@ -1,0 +1,61 @@
+{
+  "phase": "ai_semantic_review",
+  "status": "completed",
+  "timestamp": "2026-03-04T00:00:00Z",
+  "issues": [
+    {
+      "id": "DOC-001",
+      "severity": "MEDIUM",
+      "category": "文档格式",
+      "file": "commands/code-guard.md",
+      "line": 32,
+      "description": "Markdown 代码块格式错误：代码块开始标记 ```typescript 前缺少换行",
+      "current_code": "**安全检查**: 首先验证所有输入参数，```typescript",
+      "suggested_fix": "**安全检查**: 首先验证所有输入参数：\n\n```typescript",
+      "effort": "S"
+    },
+    {
+      "id": "DOC-002",
+      "severity": "LOW",
+      "category": "文档完整性",
+      "file": "README.md",
+      "line": 163,
+      "description": "链接引用：建议确保 .codeguard.example.yml 文件存在",
+      "note": "检测到新增文件 .codeguard.example.yml，链接有效",
+      "effort": "S"
+    },
+    {
+      "id": "DOC-003",
+      "severity": "LOW",
+      "category": "内容一致性",
+      "file": "assets/report-template.md",
+      "line": 276,
+      "description": "链接路径修复：从相对路径 ./references/ 改为 ../references/",
+      "note": "路径修复正确，符合文件层级结构",
+      "effort": "S"
+    }
+  ],
+  "summary": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 2,
+    "total": 3
+  },
+  "analysis_details": {
+    "files_reviewed": 9,
+    "code_samples_checked": 5,
+    "config_examples_checked": 3,
+    "security_patterns_analyzed": 24,
+    "logic_errors_found": 0,
+    "null_check_issues": 0,
+    "security_issues": 0
+  },
+  "positive_findings": [
+    "✅ 参数验证函数设计合理，有效防止命令注入",
+    "✅ 健康分数计算优化（指数衰减）更合理",
+    "✅ 新增 16 个扩展安全规则，覆盖全面",
+    "✅ Token 管理策略设计良好，支持大型 diff 分块",
+    "✅ 配置示例完整，包含必要的注释说明"
+  ]
+}

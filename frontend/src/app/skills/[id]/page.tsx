@@ -151,41 +151,37 @@ export default function SkillDetailPage() {
         </div>
       </Card>
 
-      {/* 工具列表 */}
-      <Card
-        title={<span style={{ fontWeight: 600, fontSize: 14 }}><ToolOutlined style={{ marginRight: 8, color: '#06b6d4' }} />工具 ({skill.tools.length})</span>}
-        style={sectionCardStyle} size="small"
-      >
-        {skill.tools.length > 0 ? (
+      {/* 工具列表 — 仅在有数据时展示 */}
+      {skill.tools.length > 0 && (
+        <Card
+          title={<span style={{ fontWeight: 600, fontSize: 14 }}><ToolOutlined style={{ marginRight: 8, color: '#06b6d4' }} />工具 ({skill.tools.length})</span>}
+          style={sectionCardStyle} size="small"
+        >
           <Space wrap>
             {skill.tools.map((t) => (
               <Tag key={t} style={{ background: 'rgba(6,182,212,0.1)', color: '#06b6d4', border: 'none' }}>{t}</Tag>
             ))}
           </Space>
-        ) : (
-          <span style={{ color: 'var(--text-muted)', fontSize: 12 }}>未配置工具</span>
-        )}
-      </Card>
+        </Card>
+      )}
 
-      {/* 触发关键词 */}
-      <Card
-        title={<span style={{ fontWeight: 600, fontSize: 14 }}><ThunderboltOutlined style={{ marginRight: 8, color: '#6366f1' }} />触发关键词 ({skill.triggerKeywords.length})</span>}
-        style={sectionCardStyle} size="small"
-      >
-        {skill.triggerKeywords.length > 0 ? (
+      {/* 触发关键词 — 仅在有数据时展示 */}
+      {skill.triggerKeywords.length > 0 && (
+        <Card
+          title={<span style={{ fontWeight: 600, fontSize: 14 }}><ThunderboltOutlined style={{ marginRight: 8, color: '#6366f1' }} />触发关键词 ({skill.triggerKeywords.length})</span>}
+          style={sectionCardStyle} size="small"
+        >
           <Space wrap>
             {skill.triggerKeywords.map((kw) => (
               <Tag key={kw} style={{ background: 'rgba(99,102,241,0.1)', color: '#6366f1', border: 'none' }}>{kw}</Tag>
             ))}
           </Space>
-        ) : (
-          <span style={{ color: 'var(--text-muted)', fontSize: 12 }}>未设置触发关键词</span>
-        )}
-      </Card>
+        </Card>
+      )}
 
-      {/* Prompt 模板 / 内容 */}
+      {/* 技能内容 — 页面主体 */}
       <Card
-        title={<span style={{ fontWeight: 600, fontSize: 14 }}>Prompt 模板</span>}
+        title={<span style={{ fontWeight: 600, fontSize: 14 }}>技能内容</span>}
         style={sectionCardStyle} size="small"
       >
         {editing ? (
@@ -202,7 +198,7 @@ export default function SkillDetailPage() {
             {skill.content}
           </pre>
         ) : (
-          <span style={{ color: 'var(--text-muted)', fontSize: 12 }}>未设置</span>
+          <span style={{ color: 'var(--text-muted)', fontSize: 12 }}>暂无内容</span>
         )}
       </Card>
     </div>

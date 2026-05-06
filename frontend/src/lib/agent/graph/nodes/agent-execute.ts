@@ -108,6 +108,9 @@ export async function agentExecuteNode(
     return { agentResults: [] }
   }
 
+  // 通知前端有哪些 Agent 开始执行
+  writer({ type: 'agents_start', agents: [{ agentId: task.agentId, agentName: task.agentName }] })
+
   try {
     const { result, agentName } = await runAgent(
       task.agentId,
@@ -137,16 +140,17 @@ export async function singleAgentNode(
   }
 
   try {
-    await runAgent(
+    const { result, agentName } = await runAgent(
       task.agentId,
       state.workspaceId,
       state.messages,
       task.task,
     )
     writer({ type: 'all_done' })
+    return { agentResults: [{ agentId: task.agentId, agentName, result }] }
   } catch (err) {
     const errorMsg = err instanceof Error ? err.message : '未知错误'
     writer({ type: 'error', content: errorMsg, agentName: task.agentName })
+    return { agentResults: [{ agentId: task.agentId, agentName: task.agentName, result: `错误: ${errorMsg}` }] }
   }
-  return {}
 }

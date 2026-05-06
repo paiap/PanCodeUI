@@ -17,16 +17,25 @@ function resolveModelId(model: string): string {
   return MODEL_MAP[first] || first
 }
 
+const llmCache = new Map<string, ChatAnthropic>()
+
 export function createLlm(model: string) {
+  const resolvedModel = resolveModelId(model)
+  const cached = llmCache.get(resolvedModel)
+  if (cached) return cached
+
   const providers = listProviders()
   const provider = providers.find(p => p.isDefault) || providers[0]
   if (!provider) throw new Error('未配置供应商')
 
-  return new ChatAnthropic({
+  const llm = new ChatAnthropic({
     anthropicApiUrl: provider.baseUrl,
     apiKey: provider.apiKey,
-    model: resolveModelId(model),
+    model: resolvedModel,
     temperature: 0.7,
     maxTokens: 4096,
   })
+
+  llmCache.set(resolvedModel, llm)
+  return llm
 }
