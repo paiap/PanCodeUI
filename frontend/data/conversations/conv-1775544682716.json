@@ -83,9 +83,27 @@
       "content": "🔧 代码架构师: 已加载 14 个工具",
       "isStreaming": false,
       "timestamp": "2026/4/7 14:53:32"
+    },
+    {
+      "id": "msg-1775627842119",
+      "senderId": "user",
+      "senderName": "你",
+      "senderType": "user",
+      "content": "https://yapi.myhexin.com/yapi/service/329452/interface/api/cat_489033，请你查看该yapi涉及哪些接口信息",
+      "isStreaming": false,
+      "timestamp": "2026/4/8 13:57:22"
+    },
+    {
+      "id": "msg-1775628682570",
+      "senderId": "user",
+      "senderName": "你",
+      "senderType": "user",
+      "content": "@代码架构师 https://yapi.myhexin.com/yapi/service/329452/interface/api/cat_489033，请你查看该yapi涉及哪些接口信息",
+      "isStreaming": false,
+      "timestamp": "2026/4/8 14:11:22"
     }
   ],
   "status": "active",
   "createdAt": "2026-04-07T06:51:22.716Z",
-  "updatedAt": "2026-04-07T06:53:36.606Z"
+  "updatedAt": "2026-04-22T02:30:24.504Z"
 }

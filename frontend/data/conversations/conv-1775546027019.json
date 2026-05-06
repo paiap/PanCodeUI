@@ -173,9 +173,18 @@
       "content": "🔧 代码审查专家: 已加载 14 个工具",
       "isStreaming": false,
       "timestamp": "2026/4/7 15:40:06"
+    },
+    {
+      "id": "msg-1776825255198",
+      "senderId": "user",
+      "senderName": "你",
+      "senderType": "user",
+      "content": "你好",
+      "isStreaming": false,
+      "timestamp": "2026/4/22 10:34:15"
     }
   ],
   "status": "active",
   "createdAt": "2026-04-07T07:13:47.019Z",
-  "updatedAt": "2026-04-07T07:40:19.116Z"
+  "updatedAt": "2026-04-22T02:34:33.535Z"
 }
